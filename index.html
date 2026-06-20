@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>식은 커피 연구소</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+        <path d="M11 5.8 5.7 11 4.3 9.6 12 2l7.7 7.6-1.4 1.4L13 5.8V22h-2V5.8Z" />
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <path d="M10.7 4a6.7 6.7 0 1 1 0 13.4 6.7 6.7 0 0 1 0-13.4Zm0 2a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm5.6 9 4.2 4.2-1.4 1.4-4.2-4.2 1.4-1.4Z" />
+      </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path d="M4 7h16v2H4V7Zm0 8h16v2H4v-2Z" />
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path d="m6.4 5 5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4 6.4 5Z" />
+      </symbol>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+        <path d="m14.5 5.5 6.5 6.5-6.5 6.5-1.4-1.4 4.1-4.1H3v-2h14.2l-4.1-4.1 1.4-1.4Z" />
+      </symbol>
+      <symbol id="icon-send" viewBox="0 0 24 24">
+        <path d="M21.8 3.3 3 11.2l7.4 2.5 2.5 7.4 7.9-18.8 1 .4-1-.4ZM12 12l-4-1.4 9.2-3.8-3.8 9.2-1.4-4Z" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m9.4 16.6-4-4L4 14l5.4 5.4L21 7.8l-1.4-1.4L9.4 16.6Z" />
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="식은 커피 연구소 홈">
+        <span class="brand-mark">冷</span>
+        <span>
+          <strong>식은 커피 연구소</strong>
+          <small>Cold Coffee Lab</small>
+        </span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="primaryNav">
+        <svg aria-hidden="true"><use href="#icon-menu" /></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="주요 메뉴">
+        <a href="#themes"><span>Themes</span><small>주제</small></a>
+        <a href="#notes"><span>Notes</span><small>글</small></a>
+        <a class="nav-cta" href="#subscribe"><span>Subscribe</span></a>
+        <a href="#labDesk"><span>Desk</span><small>관리</small></a>
+        <a href="my.html"><span>My</span><small>계정</small></a>
+      </nav>
+    </header>
+
+    <div class="side-tools" aria-label="빠른 도구">
+      <button class="icon-button" type="button" data-scroll-top aria-label="맨 위로 이동" title="맨 위로 이동">
+        <svg aria-hidden="true"><use href="#icon-arrow-up" /></svg>
+      </button>
+      <button class="icon-button" type="button" data-search-open aria-label="검색 열기" title="검색 열기">
+        <svg aria-hidden="true"><use href="#icon-search" /></svg>
+      </button>
+    </div>
+
+    <main id="top">
+      <section class="hero-section" aria-labelledby="heroTitle">
+        <div class="hero-image" aria-hidden="true">
+          <img src="assets/cold-coffee-hero.png" alt="" />
+        </div>
+        <div class="hero-inner">
+          <p class="eyebrow">Philosophy at Room Temperature</p>
+          <h1 id="heroTitle">
+            <span>식은 커피는</span>
+            <span>식어버린 세계의 <mark>온도계다.</mark></span>
+          </h1>
+          <p class="hero-lead">
+            뜨거운 반응이 사라진 뒤에도 남는 질문을 읽습니다. 노동, 속도,
+            돌봄, 고독, 플랫폼의 윤리를 식은 컵 앞에서 천천히 해부합니다.
+          </p>
+          <form class="hero-subscribe" data-subscribe-form>
+            <label for="heroEmail">뉴스레터 파일럿 받기</label>
+            <div>
+              <input id="heroEmail" name="email" type="email" placeholder="you@example.com" required />
+              <button type="submit">
+                <span>Subscribe</span>
+                <svg aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="themes-section" id="themes" aria-labelledby="themesTitle">
+        <div class="section-kicker">01 / Cold Themes</div>
+        <h2 id="themesTitle">
+          식은 커피 연구소는 차가워진 잔을 핑계로, 너무 빨리 지나간 세계를 다시 붙잡습니다.
+        </h2>
+        <div class="theme-grid">
+          <article class="theme-card">
+            <a class="theme-link" href="#notes">
+              <span class="theme-label">느린 공론장</span>
+              <strong>온도</strong>
+              <svg aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+            </a>
+            <p>빠른 찬반보다 오래 남는 질문을 다룹니다. 식은 말이 판단으로 변하는 시간을 관찰합니다.</p>
+            <div class="tag-row">
+              <span>공론장</span>
+              <span>감정</span>
+              <span>판단</span>
+            </div>
+          </article>
+
+          <article class="theme-card">
+            <a class="theme-link" href="#notes">
+              <span class="theme-label">보이지 않는 비용</span>
+              <strong>노동</strong>
+              <svg aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+            </a>
+            <p>차가워진 음료 뒤에 놓인 이동, 대기, 위험, 플랫폼의 명령 체계를 함께 읽습니다.</p>
+            <ul class="line-list">
+              <li><a href="#notes" data-open-post="delivered-time-labor">배달된 시간 <span>03 NOTES</span></a></li>
+              <li><a href="#notes" data-open-post="platform-hand">플랫폼의 손 <span>02 NOTES</span></a></li>
+              <li><a href="#notes" data-open-post="rest-without-guilt">휴식의 권리 <span>01 PILOT</span></a></li>
+            </ul>
+          </article>
+
+          <article class="theme-card">
+            <a class="theme-link" href="#notes">
+              <span class="theme-label">혼자 남은 컵</span>
+              <strong>돌봄</strong>
+              <svg aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+            </a>
+            <p>고독을 실패한 연결로만 부르지 않습니다. 혼자 있음이 존엄을 잃지 않는 조건을 씁니다.</p>
+            <ul class="line-list">
+              <li><a href="#notes" data-open-post="solitude-not-failure">고독의 윤리 <span>02 ESSAYS</span></a></li>
+              <li><a href="#notes" data-open-post="care-tempo">돌봄의 속도 <span>04 NOTES</span></a></li>
+              <li><a href="#notes" data-open-post="remaining-seat">남은 자리 <span>07 SCENES</span></a></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="notes-section" id="notes" aria-labelledby="notesTitle">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Pilot Notes</p>
+            <h2 id="notesTitle">파일럿 철학 노트</h2>
+          </div>
+          <div class="filter-tabs" id="filterTabs" aria-label="글 필터"></div>
+          <div class="notes-mobile-controls" aria-label="모바일 글 이동">
+            <button class="icon-button is-prev" type="button" data-notes-slide="prev" aria-label="이전 글">
+              <svg aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+            </button>
+            <button class="icon-button" type="button" data-notes-slide="next" aria-label="다음 글">
+              <svg aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="notes-grid" id="postsGrid"></div>
+      </section>
+
+      <section class="subscribe-section" id="subscribe" aria-labelledby="subscribeTitle">
+        <p class="section-kicker">02 / Newsletter</p>
+        <h2 id="subscribeTitle">
+          매주 한 잔 식은 뒤,<br />
+          아직 남아 있는 질문을 보냅니다.
+        </h2>
+        <form class="subscribe-panel" data-subscribe-form>
+          <div class="form-grid">
+            <label>
+              이름
+              <input name="name" type="text" placeholder="수연" />
+            </label>
+            <label>
+              이메일
+              <input name="email" type="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+          <fieldset>
+            <legend>관심 주제</legend>
+            <label><input type="checkbox" name="interest" value="온도" checked /> 온도</label>
+            <label><input type="checkbox" name="interest" value="노동" checked /> 노동</label>
+            <label><input type="checkbox" name="interest" value="돌봄" /> 돌봄</label>
+            <label><input type="checkbox" name="interest" value="도구" /> 도구</label>
+          </fieldset>
+          <button class="subscribe-button" type="submit">
+            <span>Subscribe</span>
+            <svg aria-hidden="true"><use href="#icon-send" /></svg>
+          </button>
+        </form>
+      </section>
+
+      <section class="lab-desk-section" id="labDesk" aria-labelledby="deskTitle">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Newsletter Desk</p>
+            <h2 id="deskTitle">연구소 데스크</h2>
+          </div>
+          <div class="role-switcher" id="roleSwitcher" aria-label="모드 선택"></div>
+        </div>
+
+        <div class="desk-grid">
+          <article class="desk-panel">
+            <h3>오늘의 상태</h3>
+            <div class="metric-grid" id="metricsGrid"></div>
+            <div class="notice-list" id="noticeList"></div>
+          </article>
+
+          <article class="desk-panel">
+            <h3>발송실</h3>
+            <form class="compose-form" id="composeForm">
+              <label>
+                제목
+                <input name="subject" type="text" value="식은 커피 연구소 파일럿 레터" required />
+              </label>
+              <label>
+                본문
+                <textarea name="body" rows="7" required>이번 주에는 식은 커피와 공론장의 온도를 함께 읽습니다. 뜨거운 반응이 떠난 뒤에도 질문은 남아 있습니다.</textarea>
+              </label>
+              <button class="primary-button" type="submit">
+                <svg aria-hidden="true"><use href="#icon-send" /></svg>
+                <span>발송 시뮬레이션</span>
+              </button>
+            </form>
+          </article>
+
+          <article class="desk-panel">
+            <h3>구독자</h3>
+            <div class="subscriber-list" id="subscriberList"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="bridge-section" aria-label="식은 커피 연구소 선언">
+        <div class="bridge-copy">
+          <p class="eyebrow">Manifesto</p>
+          <p>
+            뜨거운 언어는 쉽게 편을 가르고, 차가운 언어는 쉽게 사람을 지웁니다.
+            우리는 그 사이의 미지근한 시간을 연구합니다.
+          </p>
+          <p>
+            식은 커피는 실패한 음료가 아니라 지연된 감각입니다. 그것은 편리함이
+            지나간 자리에서 누가 어떤 온도를 대신 잃었는지 묻습니다.
+          </p>
+        </div>
+        <figure class="bridge-media">
+          <img src="assets/newsletter-workspace.png" alt="노트와 커피가 놓인 작업 공간" />
+        </figure>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>식은 커피 연구소</strong>
+        <p>뜨거움이 지나간 뒤에도 남는 질문을 천천히 기록합니다.</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="#notes">Notes</a>
+        <a href="#subscribe">Subscribe</a>
+        <a href="mailto:lab@coldcoffee.example">lab@coldcoffee.example</a>
+      </nav>
+    </footer>
+
+    <dialog class="reader-dialog" id="readerDialog"></dialog>
+
+    <dialog class="search-dialog" id="searchDialog">
+      <form class="search-panel" method="dialog">
+        <div class="search-head">
+          <label for="siteSearch">검색어</label>
+          <button class="icon-button" type="submit" aria-label="검색 닫기">
+            <svg aria-hidden="true"><use href="#icon-close" /></svg>
+          </button>
+        </div>
+        <input id="siteSearch" type="search" placeholder="식은 커피, 노동, 고독..." autocomplete="off" />
+        <div class="search-results" id="searchResults" aria-live="polite"></div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "cold-coffee-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "식은 커피 연구소 뉴스레터 MVP",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

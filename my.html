@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My · 식은 커피 연구소</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="my">
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+        <path d="M11 5.8 5.7 11 4.3 9.6 12 2l7.7 7.6-1.4 1.4L13 5.8V22h-2V5.8Z" />
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <path d="M10.7 4a6.7 6.7 0 1 1 0 13.4 6.7 6.7 0 0 1 0-13.4Zm0 2a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm5.6 9 4.2 4.2-1.4 1.4-4.2-4.2 1.4-1.4Z" />
+      </symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path d="M4 7h16v2H4V7Zm0 8h16v2H4v-2Z" />
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path d="m6.4 5 5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4 6.4 5Z" />
+      </symbol>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+        <path d="m14.5 5.5 6.5 6.5-6.5 6.5-1.4-1.4 4.1-4.1H3v-2h14.2l-4.1-4.1 1.4-1.4Z" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m9.4 16.6-4-4L4 14l5.4 5.4L21 7.8l-1.4-1.4L9.4 16.6Z" />
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#top" aria-label="식은 커피 연구소 홈">
+        <span class="brand-mark">冷</span>
+        <span>
+          <strong>식은 커피 연구소</strong>
+          <small>Cold Coffee Lab</small>
+        </span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="primaryNav">
+        <svg aria-hidden="true"><use href="#icon-menu" /></svg>
+        <span>Menu</span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="주요 메뉴">
+        <a href="index.html#themes"><span>Themes</span><small>주제</small></a>
+        <a href="index.html#notes"><span>Notes</span><small>글</small></a>
+        <a class="nav-cta" href="index.html#subscribe"><span>Subscribe</span></a>
+        <a href="index.html#labDesk"><span>Desk</span><small>관리</small></a>
+        <a class="is-active" href="my.html"><span>My</span><small>계정</small></a>
+      </nav>
+    </header>
+
+    <div class="side-tools" aria-label="빠른 도구">
+      <button class="icon-button" type="button" data-scroll-top aria-label="맨 위로 이동" title="맨 위로 이동">
+        <svg aria-hidden="true"><use href="#icon-arrow-up" /></svg>
+      </button>
+      <button class="icon-button" type="button" data-search-open aria-label="검색 열기" title="검색 열기">
+        <svg aria-hidden="true"><use href="#icon-search" /></svg>
+      </button>
+    </div>
+
+    <main class="my-page" id="top">
+      <section class="my-section my-page-section" id="account" aria-labelledby="myTitle">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">My Lab</p>
+            <h1 id="myTitle">마이 메뉴</h1>
+          </div>
+          <p class="section-note">계정 기능을 메뉴별로 나누어 확인합니다.</p>
+        </div>
+        <nav class="my-subnav" id="mySubnav" aria-label="마이 메뉴"></nav>
+        <div class="my-grid" id="myPanel"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>식은 커피 연구소</strong>
+        <p>뜨거움이 지나간 뒤에도 남는 질문을 천천히 기록합니다.</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="index.html#notes">Notes</a>
+        <a href="index.html#subscribe">Subscribe</a>
+        <a href="mailto:lab@coldcoffee.example">lab@coldcoffee.example</a>
+      </nav>
+    </footer>
+
+    <dialog class="reader-dialog" id="readerDialog"></dialog>
+
+    <dialog class="search-dialog" id="searchDialog">
+      <form class="search-panel" method="dialog">
+        <div class="search-head">
+          <label for="siteSearch">검색어</label>
+          <button class="icon-button" type="submit" aria-label="검색 닫기">
+            <svg aria-hidden="true"><use href="#icon-close" /></svg>
+          </button>
+        </div>
+        <input id="siteSearch" type="search" placeholder="식은 커피, 노동, 고독..." autocomplete="off" />
+        <div class="search-results" id="searchResults" aria-live="polite"></div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
